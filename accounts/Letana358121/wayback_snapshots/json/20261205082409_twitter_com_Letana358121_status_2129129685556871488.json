@@ -1,0 +1,337 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1669543422586421248",
+    "conversation_id": "2129103821909733706",
+    "created_at": "2026-12-05T08:24:09.000Z",
+    "display_text_range": [
+      13,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T09:24:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129129685556871488"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1567126711510204416",
+          "start": 0,
+          "username": "Kraehe_YukI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129129685556871488",
+    "in_reply_to_user_id": "1567126711510204416",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129103821909733706",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Kraehe_YukI 我捏一下"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 8040,
+        "height": 720,
+        "media_key": "13_2129103773838798848",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2129103773838798848/img/-HrjpyVPd8qr8Xeo.jpg",
+        "public_metrics": {
+          "view_count": 10
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129103773838798848/vid/avc1/476x270/EH7YTrHHvZpKgCGh.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129103773838798848/vid/avc1/634x360/soUJ80yfCwkt9QPF.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129103773838798848/vid/avc1/1270x720/nYRtrGYlg_gnuh3W.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2129103773838798848/pl/mS4vW74NRUXqO8Ig.m3u8"
+          }
+        ],
+        "width": 1270
+      },
+      {
+        "height": 680,
+        "media_key": "3_2129103802775347200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYwYoM5boAAwFmp.jpg",
+        "width": 1220
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2129103812032139264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYwYovYbEAAoJgY.jpg",
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1669543422586421248",
+        "conversation_id": "2129103821909733706",
+        "created_at": "2026-12-05T08:24:09.000Z",
+        "display_text_range": [
+          13,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T09:24:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129129685556871488"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1567126711510204416",
+              "start": 0,
+              "username": "Kraehe_YukI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129129685556871488",
+        "in_reply_to_user_id": "1567126711510204416",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129103821909733706",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Kraehe_YukI 我捏一下"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2129103773838798848",
+            "3_2129103802775347200",
+            "3_2129103812032139264"
+          ]
+        },
+        "author_id": "1567126711510204416",
+        "conversation_id": "2129103821909733706",
+        "created_at": "2026-12-05T06:41:22.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T07:41:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129103821909733706"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/y6A2ztBD9d",
+              "end": 23,
+              "expanded_url": "https://x.com/Kraehe_YukI/status/2129103821909733706/video/1",
+              "media_key": "13_2129103773838798848",
+              "start": 0,
+              "url": "https://t.co/y6A2ztBD9d"
+            },
+            {
+              "display_url": "pic.x.com/y6A2ztBD9d",
+              "end": 23,
+              "expanded_url": "https://x.com/Kraehe_YukI/status/2129103821909733706/photo/2",
+              "media_key": "3_2129103802775347200",
+              "start": 0,
+              "url": "https://t.co/y6A2ztBD9d"
+            },
+            {
+              "display_url": "pic.x.com/y6A2ztBD9d",
+              "end": 23,
+              "expanded_url": "https://x.com/Kraehe_YukI/status/2129103821909733706/photo/3",
+              "media_key": "3_2129103812032139264",
+              "start": 0,
+              "url": "https://t.co/y6A2ztBD9d"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129103821909733706",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2129103773838798848"
+          },
+          {
+            "media_key": "3_2129103802775347200"
+          },
+          {
+            "media_key": "3_2129103812032139264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 32,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/y6A2ztBD9d"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-16T03:12:43.000Z",
+        "description": "Pour ne plus jamais avoir à mentir à mon reflet，\nPour enfin devenir le papillon que j’espérais/ @Yao_freezer❤️/🇲🇴/🏳️‍⚧️🏳️‍🌈",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 108,
+                "start": 96,
+                "username": "Yao_freezer"
+              }
+            ]
+          }
+        },
+        "id": "1669543422586421248",
+        "is_identity_verified": false,
+        "location": "她的怀中",
+        "most_recent_tweet_id": "2129129685556871488",
+        "name": "SANAKA",
+        "pinned_tweet_id": "2068706275102478372",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1669543422586421248/1781518142",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096593536359796736/1wt6L31q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3591,
+          "following_count": 1559,
+          "like_count": 66583,
+          "listed_count": 8,
+          "media_count": 2585,
+          "tweet_count": 23469
+        },
+        "url": "",
+        "username": "Letana358121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-06T12:25:07.000Z",
+        "description": "一只墓地里的乌鸦。 出壳于06 \n音游相关/社交苦手/负能/双相\n阿p：@Uturo_Bune 喜欢的宝宝：@Jiangyineko\n 对象：@xiaogozz / @a08xian",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 47,
+                "start": 36,
+                "username": "Uturo_Bune"
+              },
+              {
+                "end": 66,
+                "start": 54,
+                "username": "Jiangyineko"
+              },
+              {
+                "end": 80,
+                "start": 71,
+                "username": "xiaogozz"
+              },
+              {
+                "end": 91,
+                "start": 83,
+                "username": "a08xian"
+              }
+            ]
+          }
+        },
+        "id": "1567126711510204416",
+        "is_identity_verified": false,
+        "location": "はかいし",
+        "most_recent_tweet_id": "2129103821909733706",
+        "name": "黑羽 诗织",
+        "pinned_tweet_id": "2122450303568224442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1567126711510204416/1738492712",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099458727757967360/sRixKkzn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 838,
+          "following_count": 269,
+          "like_count": 1962,
+          "listed_count": 3,
+          "media_count": 464,
+          "tweet_count": 2972
+        },
+        "url": "",
+        "username": "Kraehe_YukI",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

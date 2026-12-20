@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1669543422586421248",
+    "conversation_id": "2124058946650460303",
+    "created_at": "2026-11-21T09:13:04.000Z",
+    "display_text_range": [
+      31,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T10:13:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124068569210294532"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1489468526826082312",
+          "start": 0,
+          "username": "Diamond_Kokoro"
+        },
+        {
+          "end": 30,
+          "id": "2022253175345143809",
+          "start": 16,
+          "username": "irisdesombres"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124068569210294532",
+    "in_reply_to_user_id": "1489468526826082312",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124059237794165076",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Diamond_Kokoro @irisdesombres 我說感覺這幫順直男真的瘋魔了。。"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2124059237794165076].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2124059237794165076",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2124059237794165076"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1669543422586421248",
+        "conversation_id": "2124058946650460303",
+        "created_at": "2026-11-21T09:13:04.000Z",
+        "display_text_range": [
+          31,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T10:13:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124068569210294532"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1489468526826082312",
+              "start": 0,
+              "username": "Diamond_Kokoro"
+            },
+            {
+              "end": 30,
+              "id": "2022253175345143809",
+              "start": 16,
+              "username": "irisdesombres"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124068569210294532",
+        "in_reply_to_user_id": "1489468526826082312",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124059237794165076",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Diamond_Kokoro @irisdesombres 我說感覺這幫順直男真的瘋魔了。。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-16T03:12:43.000Z",
+        "description": "Pour ne plus jamais avoir à mentir à mon reflet，\nPour enfin devenir le papillon que j’espérais/ @Yao_freezer❤️/🇲🇴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 108,
+                "start": 96,
+                "username": "Yao_freezer"
+              }
+            ]
+          }
+        },
+        "id": "1669543422586421248",
+        "is_identity_verified": false,
+        "location": "她的怀中",
+        "most_recent_tweet_id": "2124068569210294532",
+        "name": "SANAKA",
+        "pinned_tweet_id": "2068706275102478372",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1669543422586421248/1781518142",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096593536359796736/1wt6L31q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3584,
+          "following_count": 1556,
+          "like_count": 66387,
+          "listed_count": 9,
+          "media_count": 2568,
+          "tweet_count": 23376
+        },
+        "url": "",
+        "username": "Letana358121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-02-04T05:19:13.000Z",
+        "description": "我的愛侶、摯友、收藏家和主人：@irisdesombres。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 15,
+                "username": "irisdesombres"
+              }
+            ]
+          }
+        },
+        "id": "1489468526826082312",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123988780084584474",
+        "name": "鴉尾羽",
+        "pinned_tweet_id": "2118433910703182264",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1489468526826082312/1794661774",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121591322536767488/Uwocd5eK_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 813,
+          "following_count": 199,
+          "like_count": 22405,
+          "listed_count": 1,
+          "media_count": 731,
+          "tweet_count": 17789
+        },
+        "url": "",
+        "username": "Diamond_Kokoro",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-13T10:15:18.000Z",
+        "description": "愛侶、知己、藏品和奴隸@Diamond_kokoro\n\n髮絲是妳的羽毛。予我一份十八、十九世紀式的愛，請取下妳的一縷髮絲寄我，如果能夠，它應當被我珍藏於一枚尺寸不過一至二英寸、鐫刻著鳶尾花紋樣的精緻銀匣之中，匣身鑲嵌珍珠、琺瑯、紅寶石或歐泊。因我願它長存不朽。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 11,
+                "username": "Diamond_kokoro"
+              }
+            ]
+          }
+        },
+        "id": "2022253175345143809",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2084626239864586599",
+        "name": "鴉尾鳶",
+        "pinned_tweet_id": "2091846385502933504",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2022253175345143809/1794842183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024275236531695616/xar82bpz_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 133,
+          "following_count": 224,
+          "like_count": 29046,
+          "listed_count": 0,
+          "media_count": 309,
+          "tweet_count": 12144
+        },
+        "url": "",
+        "username": "irisdesombres",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

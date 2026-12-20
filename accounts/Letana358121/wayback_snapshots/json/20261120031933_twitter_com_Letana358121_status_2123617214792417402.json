@@ -1,0 +1,298 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123417265710456832"
+      ],
+      "media_source_tweet_id": [
+        "2123417278809248079"
+      ]
+    },
+    "author_id": "1669543422586421248",
+    "conversation_id": "2123617214792417402",
+    "created_at": "2026-11-20T03:19:33.000Z",
+    "display_text_range": [
+      0,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T04:19:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123617214792417402"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2105470749217800192",
+          "start": 3,
+          "username": "gscdrd3"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/XjKWYoSqRe",
+          "end": 36,
+          "expanded_url": "https://x.com/gscdrd3/status/2123417278809248079/photo/1",
+          "media_key": "3_2123417265710456832",
+          "start": 13,
+          "url": "https://t.co/XjKWYoSqRe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123617214792417402",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2123417265710456832"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 26
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123417278809248079",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @gscdrd3: https://t.co/XjKWYoSqRe"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 490,
+        "media_key": "3_2123417265710456832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXfkwLiaYAAr2-C.jpg",
+        "width": 542
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123417265710456832"
+          ],
+          "media_source_tweet_id": [
+            "2123417278809248079"
+          ]
+        },
+        "author_id": "1669543422586421248",
+        "conversation_id": "2123617214792417402",
+        "created_at": "2026-11-20T03:19:33.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T04:19:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123617214792417402"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2105470749217800192",
+              "start": 3,
+              "username": "gscdrd3"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/XjKWYoSqRe",
+              "end": 36,
+              "expanded_url": "https://x.com/gscdrd3/status/2123417278809248079/photo/1",
+              "media_key": "3_2123417265710456832",
+              "start": 13,
+              "url": "https://t.co/XjKWYoSqRe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123617214792417402",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2123417265710456832"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 26
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123417278809248079",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @gscdrd3: https://t.co/XjKWYoSqRe"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123417265710456832"
+          ]
+        },
+        "author_id": "2105470749217800192",
+        "conversation_id": "2123417278809248079",
+        "created_at": "2026-11-19T14:05:05.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T15:05:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123417278809248079"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XjKWYoSqRe",
+              "end": 23,
+              "expanded_url": "https://x.com/gscdrd3/status/2123417278809248079/photo/1",
+              "media_key": "3_2123417265710456832",
+              "start": 0,
+              "url": "https://t.co/XjKWYoSqRe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123417278809248079",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2123417265710456832"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 56,
+          "impression_count": 14427,
+          "like_count": 599,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 26
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/XjKWYoSqRe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-16T03:12:43.000Z",
+        "description": "Pour ne plus jamais avoir à mentir à mon reflet，\nPour enfin devenir le papillon que j’espérais/ @Yao_freezer❤️/🇲🇴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 108,
+                "start": 96,
+                "username": "Yao_freezer"
+              }
+            ]
+          }
+        },
+        "id": "1669543422586421248",
+        "is_identity_verified": false,
+        "location": "她的怀中",
+        "most_recent_tweet_id": "2123617214792417402",
+        "name": "SANAKA",
+        "pinned_tweet_id": "2068706275102478372",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1669543422586421248/1781518142",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096593536359796736/1wt6L31q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3586,
+          "following_count": 1557,
+          "like_count": 66354,
+          "listed_count": 9,
+          "media_count": 2568,
+          "tweet_count": 23369
+        },
+        "url": "",
+        "username": "Letana358121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-01T01:33:04.000Z",
+        "description": "he/she/they 任何代词 @dual_runplex",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 17,
+                "username": "dual_runplex"
+              }
+            ]
+          }
+        },
+        "id": "2105470749217800192",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123616602692464744",
+        "name": "网调且骚爹",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105470749217800192/1790818590",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122955107939790848/_-KoB2dd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1311,
+          "following_count": 1064,
+          "like_count": 1023,
+          "listed_count": 4,
+          "media_count": 164,
+          "tweet_count": 1368
+        },
+        "url": "",
+        "username": "gscdrd3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,413 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1669543422586421248",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "ここにディスクリプションが入ります。",
+          "id": "2115309533438312449",
+          "name": "クエリテスト"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "ここはディスクリプション",
+          "id": "2115326816940433408",
+          "name": "クエリテスト3"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "これはディスクリプション",
+          "id": "2115729034227097600",
+          "name": "クエリテスト6（ハンドルだけ）"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "ディスクリプション",
+          "id": "2115733262026883073",
+          "name": "クエリテスト7（キーワードのみ）"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "ここにディスクリプションが入ります\n",
+          "id": "2115314923563577344",
+          "name": "クエリテスト2"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "ディスクリプション",
+          "id": "2115739053417021441",
+          "name": "クエリテスト8（最新のみ）"
+        }
+      }
+    ],
+    "conversation_id": "2115758651940237431",
+    "created_at": "2026-10-29T10:52:26.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T11:52:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115758651940237431"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Letana358121/s…",
+          "end": 63,
+          "expanded_url": "https://twitter.com/Letana358121/status/2115758475544567862",
+          "start": 40,
+          "url": "https://t.co/pFM45lldc1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115758651940237431",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115758475544567862",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "而且你妈的六千块了还要两个人一间房，我可不想跟莫名其妙的精神小伙男住一间房一周 https://t.co/pFM45lldc1"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1669543422586421248",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "ここにディスクリプションが入ります。",
+              "id": "2115309533438312449",
+              "name": "クエリテスト"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "ここはディスクリプション",
+              "id": "2115326816940433408",
+              "name": "クエリテスト3"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "これはディスクリプション",
+              "id": "2115729034227097600",
+              "name": "クエリテスト6（ハンドルだけ）"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "ディスクリプション",
+              "id": "2115733262026883073",
+              "name": "クエリテスト7（キーワードのみ）"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "ここにディスクリプションが入ります\n",
+              "id": "2115314923563577344",
+              "name": "クエリテスト2"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "ディスクリプション",
+              "id": "2115739053417021441",
+              "name": "クエリテスト8（最新のみ）"
+            }
+          }
+        ],
+        "conversation_id": "2115758651940237431",
+        "created_at": "2026-10-29T10:52:26.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T11:52:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115758651940237431"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Letana358121/s…",
+              "end": 63,
+              "expanded_url": "https://twitter.com/Letana358121/status/2115758475544567862",
+              "start": 40,
+              "url": "https://t.co/pFM45lldc1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115758651940237431",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115758475544567862",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "而且你妈的六千块了还要两个人一间房，我可不想跟莫名其妙的精神小伙男住一间房一周 https://t.co/pFM45lldc1"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1669543422586421248",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "ここにディスクリプションが入ります。",
+              "id": "2115309533438312449",
+              "name": "クエリテスト"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "ここはディスクリプション",
+              "id": "2115326816940433408",
+              "name": "クエリテスト3"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "これはディスクリプション",
+              "id": "2115729034227097600",
+              "name": "クエリテスト6（ハンドルだけ）"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "ディスクリプション",
+              "id": "2115733262026883073",
+              "name": "クエリテスト7（キーワードのみ）"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "ここにディスクリプションが入ります\n",
+              "id": "2115314923563577344",
+              "name": "クエリテスト2"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "ディスクリプション",
+              "id": "2115739053417021441",
+              "name": "クエリテスト8（最新のみ）"
+            }
+          }
+        ],
+        "conversation_id": "2115758475544567862",
+        "created_at": "2026-10-29T10:51:44.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T11:51:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115758475544567862"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115758475544567862",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我们学校高三毕业旅行是六千块去北京，我说真是疯了我三千块能在北京住一个月不去，结果不去的要回去学校不上课就坐着，到底要干啥。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-16T03:12:43.000Z",
+        "description": "Pour ne plus jamais avoir à mentir à mon reflet，\nPour enfin devenir le papillon que j’espérais/ @Yao_freezer❤️/🇲🇴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 108,
+                "start": 96,
+                "username": "Yao_freezer"
+              }
+            ]
+          }
+        },
+        "id": "1669543422586421248",
+        "is_identity_verified": false,
+        "location": "她的怀中",
+        "most_recent_tweet_id": "2115758651940237431",
+        "name": "SANAKA",
+        "pinned_tweet_id": "2068706275102478372",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1669543422586421248/1781518142",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096593536359796736/1wt6L31q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3604,
+          "following_count": 1561,
+          "like_count": 65850,
+          "listed_count": 9,
+          "media_count": 2546,
+          "tweet_count": 23162
+        },
+        "url": "",
+        "username": "Letana358121",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

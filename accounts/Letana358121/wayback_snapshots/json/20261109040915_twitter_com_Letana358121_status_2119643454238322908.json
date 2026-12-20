@@ -1,0 +1,320 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1669543422586421248",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1370143648776523779",
+          "name": "Arcaea"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1359647921210159105",
+          "name": "Rhythm games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1370143648776523779",
+          "name": "Arcaea"
+        }
+      }
+    ],
+    "conversation_id": "2119643454238322908",
+    "created_at": "2026-11-09T04:09:15.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T05:09:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119643454238322908"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2053862733028962304",
+          "start": 3,
+          "username": "sxcfxj1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119643454238322908",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 18
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119371645207081433",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sxcfxj1: 「我喜欢你。」这句话，太轻浮。\n「我爱你。」这句话，太沉重。\n「我陪你打Arcaea。」这句话，还不够。\n「我陪你打中二节奏。」这句话，还不够。\n「我陪你打喵斯。」这句话，还不够。\n「我陪你打pjsk。」这句话，还不够。\n「我陪你打旋转音律。」这句话，…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1669543422586421248",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1370143648776523779",
+              "name": "Arcaea"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1359647921210159105",
+              "name": "Rhythm games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1370143648776523779",
+              "name": "Arcaea"
+            }
+          }
+        ],
+        "conversation_id": "2119643454238322908",
+        "created_at": "2026-11-09T04:09:15.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T05:09:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119643454238322908"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2053862733028962304",
+              "start": 3,
+              "username": "sxcfxj1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119643454238322908",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 18
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119371645207081433",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sxcfxj1: 「我喜欢你。」这句话，太轻浮。\n「我爱你。」这句话，太沉重。\n「我陪你打Arcaea。」这句话，还不够。\n「我陪你打中二节奏。」这句话，还不够。\n「我陪你打喵斯。」这句话，还不够。\n「我陪你打pjsk。」这句话，还不够。\n「我陪你打旋转音律。」这句话，…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2053862733028962304",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1370143648776523779",
+              "name": "Arcaea"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1359647921210159105",
+              "name": "Rhythm games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1370143648776523779",
+              "name": "Arcaea"
+            }
+          }
+        ],
+        "conversation_id": "2119371645207081433",
+        "created_at": "2026-11-08T10:09:10.000Z",
+        "display_text_range": [
+          0,
+          150
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T11:09:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119371645207081433"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119371645207081433",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "「我喜欢你。」这句话，太轻浮。\n「我爱你。」这句话，太沉重。\n「我陪你打Arcaea。」这句话，还不够。\n「我陪你打中二节奏。」这句话，还不够。\n「我陪你打喵斯。」这句话，还不够。\n「我陪你打pjsk。」这句话，还不够。\n「我陪你打旋转音律。」这句话，还不够。\n「我陪你打SDVX。」这句话，还不够。\n「我陪你打音击。」这句话，还不够。\n「我陪你打Cytus。」这句话，还不够。\n「我陪你打舞萌dx。」这句话，刚刚好。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 5735,
+          "like_count": 165,
+          "quote_count": 2,
+          "reply_count": 23,
+          "retweet_count": 18
+        },
+        "reply_settings": "everyone",
+        "text": "「我喜欢你。」这句话，太轻浮。\n「我爱你。」这句话，太沉重。\n「我陪你打Arcaea。」这句话，还不够。\n「我陪你打中二节奏。」这句话，还不够。\n「我陪你打喵斯。」这句话，还不够。\n「我陪你打pjsk。」这句话，还不够。\n「我陪你打旋转音律。」这句话，还不够。\n「我陪你打SDVX。」这句话，还不够。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-16T03:12:43.000Z",
+        "description": "Pour ne plus jamais avoir à mentir à mon reflet，\nPour enfin devenir le papillon que j’espérais/ @Yao_freezer❤️/🇲🇴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 108,
+                "start": 96,
+                "username": "Yao_freezer"
+              }
+            ]
+          }
+        },
+        "id": "1669543422586421248",
+        "is_identity_verified": false,
+        "location": "她的怀中",
+        "most_recent_tweet_id": "2119643454238322908",
+        "name": "SANAKA",
+        "pinned_tweet_id": "2068706275102478372",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1669543422586421248/1781518142",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096593536359796736/1wt6L31q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3599,
+          "following_count": 1568,
+          "like_count": 66216,
+          "listed_count": 9,
+          "media_count": 2556,
+          "tweet_count": 23278
+        },
+        "url": "",
+        "username": "Letana358121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-11T15:40:22.000Z",
+        "description": "马学士 三又",
+        "id": "2053862733028962304",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119641601568104657",
+        "name": "不知道",
+        "pinned_tweet_id": "2113484953287803218",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101217316315017216/6y5USdEa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9442,
+          "following_count": 9199,
+          "like_count": 7583,
+          "listed_count": 6,
+          "media_count": 482,
+          "tweet_count": 12275
+        },
+        "url": "",
+        "username": "sxcfxj1",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

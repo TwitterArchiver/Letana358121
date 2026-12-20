@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1669543422586421248",
+    "conversation_id": "2112543902737854601",
+    "created_at": "2026-10-20T13:58:10.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T14:58:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112543902737854601"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1865398143480954880",
+          "start": 3,
+          "username": "foxovo41272"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112543902737854601",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 55
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112475795331674223",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @foxovo41272: 我反而畏惧原生家庭太好的，你的痛苦他一点都无法理解……"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1669543422586421248",
+        "conversation_id": "2112543902737854601",
+        "created_at": "2026-10-20T13:58:10.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T14:58:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112543902737854601"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1865398143480954880",
+              "start": 3,
+              "username": "foxovo41272"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112543902737854601",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 55
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112475795331674223",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @foxovo41272: 我反而畏惧原生家庭太好的，你的痛苦他一点都无法理解……"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1865398143480954880",
+        "conversation_id": "2112475795331674223",
+        "created_at": "2026-10-20T09:27:32.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T10:27:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112475795331674223"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Defellx9qj/sta…",
+              "end": 51,
+              "expanded_url": "https://twitter.com/Defellx9qj/status/2111880652434079886",
+              "start": 28,
+              "url": "https://t.co/90UJL0RqIQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112475795331674223",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 19,
+          "impression_count": 38757,
+          "like_count": 1182,
+          "quote_count": 26,
+          "reply_count": 68,
+          "retweet_count": 55
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111880652434079886",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我反而畏惧原生家庭太好的，你的痛苦他一点都无法理解…… https://t.co/90UJL0RqIQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-16T03:12:43.000Z",
+        "description": "Pour ne plus jamais avoir à mentir à mon reflet，\nPour enfin devenir le papillon que j’espérais/ @Yao_freezer❤️/🇲🇴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 108,
+                "start": 96,
+                "username": "Yao_freezer"
+              }
+            ]
+          }
+        },
+        "id": "1669543422586421248",
+        "is_identity_verified": false,
+        "location": "她的怀中",
+        "most_recent_tweet_id": "2112543902737854601",
+        "name": "SANAKA",
+        "pinned_tweet_id": "2068706275102478372",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1669543422586421248/1781518142",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096593536359796736/1wt6L31q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3606,
+          "following_count": 1567,
+          "like_count": 65654,
+          "listed_count": 9,
+          "media_count": 2535,
+          "tweet_count": 23092
+        },
+        "url": "",
+        "username": "Letana358121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-07T14:09:21.000Z",
+        "description": "一个爱碎碎念的人  istj\n不聊骚不加v不约\n会查主页成分回关 礼貌的私信都会回 \n不要给我发不礼貌的东西和私密照片\n可以在这问我问题↓↓↓",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/foxovo41272",
+                "end": 23,
+                "expanded_url": "http://ngl.link/foxovo41272",
+                "start": 0,
+                "url": "https://t.co/u9a7sbCSAo"
+              }
+            ]
+          }
+        },
+        "id": "1865398143480954880",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2112492449557791145",
+        "name": "Foxovo",
+        "pinned_tweet_id": "2109586088159564167",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1865398143480954880/1790665163",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100211282188304384/RZVBQqNf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 105,
+          "following_count": 59,
+          "like_count": 2171,
+          "listed_count": 0,
+          "media_count": 25,
+          "tweet_count": 802
+        },
+        "url": "https://t.co/u9a7sbCSAo",
+        "username": "foxovo41272",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

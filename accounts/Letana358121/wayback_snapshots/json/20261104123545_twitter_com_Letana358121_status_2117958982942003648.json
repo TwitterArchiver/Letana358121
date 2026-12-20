@@ -1,0 +1,334 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2117662263209566208"
+      ],
+      "media_source_tweet_id": [
+        "2117662284017459494"
+      ]
+    },
+    "author_id": "1669543422586421248",
+    "conversation_id": "2117958982942003648",
+    "created_at": "2026-11-04T12:35:45.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T13:35:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117958982942003648"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 42,
+          "start": 18,
+          "tag": "ALLNet緊急メンテナンスの理由だと思うもの"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1362903486807953408",
+          "start": 3,
+          "username": "01610134910_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Ngzu8lhrQp",
+          "end": 66,
+          "expanded_url": "https://x.com/01610134910_/status/2117662284017459494/video/1",
+          "media_key": "13_2117662263209566208",
+          "start": 43,
+          "url": "https://t.co/Ngzu8lhrQp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117958982942003648",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "13_2117662263209566208"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 13
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117662284017459494",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @01610134910_: #ALLNet緊急メンテナンスの理由だと思うもの https://t.co/Ngzu8lhrQp"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10060,
+        "height": 1228,
+        "media_key": "13_2117662263209566208",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117662263209566208/img/59bmXI8-ZyUs1IKa.jpg",
+        "public_metrics": {
+          "view_count": 2582
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117662263209566208/vid/avc1/320x690/ZZZT6Q8hFtdrVNtP.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117662263209566208/vid/avc1/480x1036/u9rEgZm25vZJga-i.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117662263209566208/vid/avc1/568x1228/9M07yZ47IwJIGOwn.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117662263209566208/pl/HDevk6AQ1223DtUn.m3u8?v=cfc"
+          }
+        ],
+        "width": 568
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117662263209566208"
+          ],
+          "media_source_tweet_id": [
+            "2117662284017459494"
+          ]
+        },
+        "author_id": "1669543422586421248",
+        "conversation_id": "2117958982942003648",
+        "created_at": "2026-11-04T12:35:45.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T13:35:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117958982942003648"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 42,
+              "start": 18,
+              "tag": "ALLNet緊急メンテナンスの理由だと思うもの"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1362903486807953408",
+              "start": 3,
+              "username": "01610134910_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ngzu8lhrQp",
+              "end": 66,
+              "expanded_url": "https://x.com/01610134910_/status/2117662284017459494/video/1",
+              "media_key": "13_2117662263209566208",
+              "start": 43,
+              "url": "https://t.co/Ngzu8lhrQp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117958982942003648",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2117662263209566208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117662284017459494",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @01610134910_: #ALLNet緊急メンテナンスの理由だと思うもの https://t.co/Ngzu8lhrQp"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117662263209566208"
+          ]
+        },
+        "author_id": "1362903486807953408",
+        "conversation_id": "2117662284017459494",
+        "created_at": "2026-11-03T16:56:47.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T17:56:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117662284017459494"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 24,
+              "start": 0,
+              "tag": "ALLNet緊急メンテナンスの理由だと思うもの"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ngzu8lhrQp",
+              "end": 48,
+              "expanded_url": "https://x.com/01610134910_/status/2117662284017459494/video/1",
+              "media_key": "13_2117662263209566208",
+              "start": 25,
+              "url": "https://t.co/Ngzu8lhrQp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117662284017459494",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2117662263209566208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 51,
+          "impression_count": 4944,
+          "like_count": 120,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "#ALLNet緊急メンテナンスの理由だと思うもの https://t.co/Ngzu8lhrQp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-16T03:12:43.000Z",
+        "description": "Pour ne plus jamais avoir à mentir à mon reflet，\nPour enfin devenir le papillon que j’espérais/ @Yao_freezer❤️/🇲🇴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 108,
+                "start": 96,
+                "username": "Yao_freezer"
+              }
+            ]
+          }
+        },
+        "id": "1669543422586421248",
+        "is_identity_verified": false,
+        "location": "她的怀中",
+        "most_recent_tweet_id": "2117958982942003648",
+        "name": "SANAKA",
+        "pinned_tweet_id": "2068706275102478372",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1669543422586421248/1781518142",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096593536359796736/1wt6L31q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3605,
+          "following_count": 1567,
+          "like_count": 66027,
+          "listed_count": 9,
+          "media_count": 2551,
+          "tweet_count": 23219
+        },
+        "url": "",
+        "username": "Letana358121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-19T23:15:02.000Z",
+        "description": "maimai/真・橙神 真・白･桃・橙舞舞",
+        "id": "1362903486807953408",
+        "is_identity_verified": false,
+        "location": "神奈川",
+        "most_recent_tweet_id": "2117662284017459494",
+        "name": "ミラン",
+        "pinned_tweet_id": "2002580494580658317",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1362903486807953408/1707006751",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1755219921259356160/6UdmCeRY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 236,
+          "following_count": 255,
+          "like_count": 7171,
+          "listed_count": 2,
+          "media_count": 296,
+          "tweet_count": 1071
+        },
+        "url": "",
+        "username": "01610134910_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
